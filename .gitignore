@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.expo/
+package-lock.json
+
+# Python
+studApi/studenv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Build
+build/
+dist/
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
